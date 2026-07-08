@@ -1,0 +1,18 @@
+"use client";
+import { useState } from "react";
+import { useRouter } from "next/navigation";
+import Link from "next/link";
+
+export default function Register() {
+
+
+  return (
+
+    <div className="auth-page">
+      <form className="auth-card">  
+        <p>ติดต่อได้ที่</p>
+        <p>สักที่นึง</p>
+      </form>
+    </div>
+  );
+}
